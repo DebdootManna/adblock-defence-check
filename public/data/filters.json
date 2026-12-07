@@ -1,257 +1,247 @@
 {
-  "last_updated": "2026-12-06T06:13:46.162Z",
+  "last_updated": "2026-12-07T06:42:56.015Z",
   "sources": {
     "easylist": {
       "url": "https://easylist.to/easylist/easylist.txt",
-      "checksum": "0bc001f816626605f25660740324048a95f600d32ee7309c5ccb70dc827cf0b8"
+      "checksum": "545749c7d1acc8efac0b3a18c0cc85435d23bb43d0391394346ef7f17a48fa82"
     },
     "easyprivacy": {
       "url": "https://easylist.to/easylist/easyprivacy.txt",
-      "checksum": "c78706d69d85afc83719259e911bf78dfe0d64d7340601fda4ad0169af858bf5"
+      "checksum": "edcb0c20194764b42d4a5ed8403ea99e8bc2d7065f18ef2afd588c0ad159b40c"
     },
     "adguard": {
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
-      "checksum": "274f80d6a7895a64682b49a915267fb302493225210f0377a1c4796b86aa0f32"
+      "checksum": "d83b86104987df4a1bbb34017fd895d94b10cb748a1d80d0f2228f39bfe6fc66"
     },
     "oisd": {
       "url": "https://abp.oisd.nl/basic/",
-      "checksum": "27767cbda351a607260d3627714d9a0249f54d7fada11baf062ec337f8c51d0f"
+      "checksum": "d795c58e10aa8fd76bfb71ccca1aa0aa7515c8138e8ae3407cc01405e698acd5"
     }
   },
   "rules": [
     {
       "category": "ADS",
-      "target": "exteriorsingularsharply.com",
+      "target": "data.alerts.business.fyrst.de",
+      "source": "adguard"
+    },
+    {
+      "category": "ADS",
+      "target": "trk.dronepilotgroundschool.com",
+      "source": "adguard"
+    },
+    {
+      "category": "ADS",
+      "target": "zhdqegmnehrpl.site",
       "source": "easylist"
     },
     {
       "category": "ADS",
-      "target": "analytics.algomoneo.com",
+      "target": "sillinessclearly.com",
       "source": "adguard"
     },
     {
       "category": "ADS",
-      "target": "ixcnbqid.com",
+      "target": "ss.getwiggybuddy.com",
+      "source": "adguard"
+    },
+    {
+      "category": "ADS",
+      "target": "boatssolar.com",
+      "source": "adguard"
+    },
+    {
+      "category": "ADS",
+      "target": "sst.nichecoaching.net",
+      "source": "adguard"
+    },
+    {
+      "category": "ADS",
+      "target": "abyss.by-hela.com",
+      "source": "adguard"
+    },
+    {
+      "category": "ADS",
+      "target": "yhyuxrfbsweho.site",
       "source": "easylist"
     },
     {
       "category": "ADS",
-      "target": "ashtraythreederange.com",
+      "target": "hdbkell.com",
       "source": "easylist"
     },
     {
       "category": "ADS",
-      "target": "revive.ahk.de",
-      "source": "adguard"
-    },
-    {
-      "category": "ADS",
-      "target": "app.mogosme.com",
-      "source": "adguard"
-    },
-    {
-      "category": "ADS",
-      "target": "gtm.quarkrh.com.br",
-      "source": "adguard"
-    },
-    {
-      "category": "ADS",
-      "target": "t.dilling.fr",
-      "source": "adguard"
-    },
-    {
-      "category": "ADS",
-      "target": "aliasfoot.com",
+      "target": "lonyfoj.com",
       "source": "easylist"
     },
     {
       "category": "ADS",
-      "target": "adotmob.com",
-      "source": "easylist"
-    },
-    {
-      "category": "ADS",
-      "target": "rgjbtn.paleokorea.co.kr",
+      "target": "xps.huk24.de",
       "source": "adguard"
     },
     {
       "category": "ADS",
-      "target": "wrothypappyri.qpon",
-      "source": "easylist"
-    },
-    {
-      "category": "ADS",
-      "target": "m.elleure.nl",
+      "target": "gtm.casadaslanternastk.com.br",
       "source": "adguard"
     },
     {
       "category": "ADS",
-      "target": "analytics.turk.pro",
+      "target": "gtm.alphasystemas.com.br",
       "source": "adguard"
     },
     {
       "category": "ADS",
-      "target": "stat.wk-formation.fr",
+      "target": "31ezrbosr6.com",
       "source": "adguard"
     },
     {
       "category": "ANALYTICS",
-      "target": "gloomyseason.com",
+      "target": "jfo0.societegenerale.fr",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "a8.daredemomobile.com",
+      "target": "smetrics.kaercher.com",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "a8.zzz-land.com",
+      "target": "app.soec.ca",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "smetrics.boehringer-ingelheim.ua",
+      "target": "tr.info.fulli.com",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "fahmta.lipsum.com",
+      "target": "itservices.ricoh.ie",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "cloudflare-analiytics.pages.dev",
+      "target": "somnit.equinox.com",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "tracking.ehrintelligence.com",
+      "target": "guhyqz.hawesko.de",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "9189.pandasuite.io",
+      "target": "icywinter.com",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "tr.afpa.espmp-cufr.net",
+      "target": "marketing.stillsecure.com",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "bkrtx.com",
+      "target": "hystericalfinger.com",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "marketing.taskus.com",
+      "target": "plausible.promlens.com",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "opinary.com",
+      "target": "pixelzirkus.gameforge.com",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "omni.deloittenet.deloitte.com",
+      "target": "alaskaair.com",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "smetrics.allianz.com.au",
+      "target": "sanalytics.metro.de",
       "source": "easyprivacy"
     },
     {
       "category": "ANALYTICS",
-      "target": "jqlzwb.bauhaus.fi",
+      "target": "go.imaginecommunications.com",
       "source": "easyprivacy"
     },
     {
       "category": "General",
-      "target": "fhefrnwqsjozv.site",
+      "target": "media.accdn.dev",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "byflcjyrqcqvd.site",
+      "target": "rphhxtvjiznxl.online",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "ilrkcyoqtybaf.website",
+      "target": "kwjfejtnfuxlj.space",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "dazu57wmpm14b.cloudfront.net",
+      "target": "do7gsv4xsf.com",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "mellowwatch.pro",
+      "target": "1lqo9rl9394bqo5opcbq6rfmxg3z2.cfd",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "liejowler.com",
+      "target": "d3n4krap0yfivk.cloudfront.net",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "nottzm.4qcwpbb9nofjjxoqw81toq.cyou",
+      "target": "dear-soil.com",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "hzliysssgeygx.online",
+      "target": "livdnkbosjtwv.website",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "anaconda.zephyrus.gg",
+      "target": "similaroof.com",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "xfpauardl.com",
+      "target": "braverybreezebinding.com",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "wboqkrlaxfxlsg.com",
+      "target": "hutteddyinfluenced.com",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "matomo.yourbabycanlearn.eu",
+      "target": "liqbtrights.xyz",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "logs.tourister.ru",
+      "target": "weekendorgans.com",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "ppnttuhyigcdy.website",
+      "target": "magicalanswer.com",
       "source": "oisd"
     },
     {
       "category": "General",
-      "target": "ooydxblhaegrz.website",
-      "source": "oisd"
-    },
-    {
-      "category": "SOCIAL",
-      "target": "an.facebook.com",
-      "source": "oisd"
-    },
-    {
-      "category": "SOCIAL",
-      "target": "log.pinterest.com",
+      "target": "uweohpauhitgm.online",
       "source": "oisd"
     },
     {
@@ -261,12 +251,12 @@
     },
     {
       "category": "SOCIAL",
-      "target": "rtb-trk4.linkedin.com",
+      "target": "log.pinterest.com",
       "source": "oisd"
     },
     {
       "category": "SOCIAL",
-      "target": "twitter.sx",
+      "target": "an.facebook.com",
       "source": "oisd"
     },
     {
@@ -276,7 +266,17 @@
     },
     {
       "category": "SOCIAL",
-      "target": "rtb-us-east.linkedin.com",
+      "target": "trk2.pinterest.com",
+      "source": "oisd"
+    },
+    {
+      "category": "SOCIAL",
+      "target": "twitter.sx",
+      "source": "oisd"
+    },
+    {
+      "category": "SOCIAL",
+      "target": "trk.pinterest.com",
       "source": "oisd"
     },
     {
@@ -286,32 +286,12 @@
     },
     {
       "category": "SOCIAL",
-      "target": "trk2.pinterest.com",
+      "target": "rtb-trk4.linkedin.com",
       "source": "oisd"
     },
     {
       "category": "SOCIAL",
-      "target": "trk.pinterest.com",
-      "source": "oisd"
-    },
-    {
-      "category": "MALWARE",
-      "target": "genesis.malwarebytes.com",
-      "source": "oisd"
-    },
-    {
-      "category": "MALWARE",
-      "target": "heaterlumberexploit.com",
-      "source": "oisd"
-    },
-    {
-      "category": "MALWARE",
-      "target": "ransommaliciousveneering.com",
-      "source": "oisd"
-    },
-    {
-      "category": "MALWARE",
-      "target": "ransomnotify.com",
+      "target": "rtb-us-east.linkedin.com",
       "source": "oisd"
     },
     {
@@ -321,7 +301,7 @@
     },
     {
       "category": "MALWARE",
-      "target": "previouslyvaluableexploit.com",
+      "target": "ransommaliciousveneering.com",
       "source": "oisd"
     },
     {
@@ -331,17 +311,37 @@
     },
     {
       "category": "MALWARE",
-      "target": "leisurelyexploit.com",
+      "target": "previouslyvaluableexploit.com",
       "source": "oisd"
     },
     {
       "category": "MALWARE",
-      "target": "violentlinedexploit.com",
+      "target": "genesis.malwarebytes.com",
       "source": "oisd"
     },
     {
       "category": "MALWARE",
       "target": "udgrbq.malwarebytes.com",
+      "source": "oisd"
+    },
+    {
+      "category": "MALWARE",
+      "target": "ransomnotify.com",
+      "source": "oisd"
+    },
+    {
+      "category": "MALWARE",
+      "target": "leisurelyexploit.com",
+      "source": "oisd"
+    },
+    {
+      "category": "MALWARE",
+      "target": "heaterlumberexploit.com",
+      "source": "oisd"
+    },
+    {
+      "category": "MALWARE",
+      "target": "violentlinedexploit.com",
       "source": "oisd"
     },
     {
