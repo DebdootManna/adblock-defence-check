@@ -6201,3 +6201,20 @@
 2026-12-11T13:58:31.877Z - - Cosmetic: 2 rules (3.0%)
 2026-12-11T13:58:31.877Z - Rules comparison: 45 added, 45 removed.
 2026-12-11T13:58:31.877Z - Successfully generated new filters.json with 66 rules.
+2026-12-12T13:56:15.809Z - Starting filter update process...
+2026-12-12T13:56:15.995Z - Source 'easylist' has changed.
+2026-12-12T13:56:16.068Z - Source 'easyprivacy' has changed.
+2026-12-12T13:56:17.389Z - Source 'adguard' has changed.
+2026-12-12T13:56:19.028Z - Source 'oisd' has changed.
+2026-12-12T13:56:19.028Z - Changes detected. Proceeding to build new filter list.
+2026-12-12T13:56:19.617Z - Total processed rules: 365795
+2026-12-12T13:56:19.617Z - Total ignored cosmetic rules: 37566
+2026-12-12T13:56:19.883Z - Category breakdown:
+2026-12-12T13:56:19.883Z - - ADS: 15 rules (22.7%)
+2026-12-12T13:56:19.883Z - - ANALYTICS: 15 rules (22.7%)
+2026-12-12T13:56:19.883Z - - General: 15 rules (22.7%)
+2026-12-12T13:56:19.883Z - - SOCIAL: 10 rules (15.2%)
+2026-12-12T13:56:19.883Z - - MALWARE: 9 rules (13.6%)
+2026-12-12T13:56:19.884Z - - Cosmetic: 2 rules (3.0%)
+2026-12-12T13:56:19.884Z - Rules comparison: 45 added, 45 removed.
+2026-12-12T13:56:19.884Z - Successfully generated new filters.json with 66 rules.
